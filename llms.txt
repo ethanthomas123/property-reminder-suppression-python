@@ -1,0 +1,19 @@
+# property-reminder-suppression-python
+
+> Python property reminders that check email suppression before sending inspection notices.
+
+## What this repository proves
+
+User outcome: A typed inspection reminder workflow that skips suppressed addresses before email delivery.
+Use case: property-email-suppression
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.email.suppression.check`
+
+Infrai capabilities used: email.suppression.check, email.send
+Runnable entry points: `scripts/demo.py`
+Verification sources: `tests/test_suppression.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
